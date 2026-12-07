@@ -15,12 +15,15 @@
 ## 作品照片
 
 <p align="center">
-  <img src="images/embedded-control-board.jpg" width="48%" alt="作品照片">
-  <img src="images/quiz-buzzer.jpg" width="48%" alt="作品照片">
+  <img src="images/work-1.jpg" width="48%" alt="作品照片">
+  <img src="images/work-2.jpg" width="48%" alt="作品照片">
 </p>
-
 <p align="center">
-  <img src="images/audio-led-device.jpg" width="36%" alt="作品照片">
+  <img src="images/work-3.jpg" width="40%" alt="作品照片">
+</p>
+<p align="center">
+  <img src="images/work-4.jpg" width="48%" alt="作品照片">
+  <img src="images/work-5.jpg" width="48%" alt="作品照片">
 </p>
 
 ## 文档

@@ -15,17 +15,12 @@
 ## 作品照片
 
 <p align="center">
-  <img src="images/embedded-control-board.jpg" width="48%" alt="智能垃圾桶实物">
-  <img src="images/quiz-buzzer.jpg" width="48%" alt="八路抢答器实物">
-</p>
-<p align="center">
-  <sub>智能垃圾桶 · TCRT5000 红外检测 / 光敏 / SG90 舵机　　|　　八路抢答器 · 51 单片机 / 数码管 / 蜂鸣器</sub>
+  <img src="images/embedded-control-board.jpg" width="48%" alt="作品照片">
+  <img src="images/quiz-buzzer.jpg" width="48%" alt="作品照片">
 </p>
 
 <p align="center">
-  <img src="images/audio-led-device.jpg" width="36%" alt="音乐频谱灯实物">
-  <br>
-  <sub>音乐频谱灯 · 音频输入 / LED 驱动</sub>
+  <img src="images/audio-led-device.jpg" width="36%" alt="作品照片">
 </p>
 
 ## 文档
